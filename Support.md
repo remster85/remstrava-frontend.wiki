@@ -1,5 +1,7 @@
 Map kubectl to aks :  ```az aks get-credentials --resource-group remstravaactivities --name remstrava```
 
+
+Create public IP address 
 ```
 az network public-ip create --resource-group MC_remstravaactivities_remstrava_centralus --name myAKSPublicIP --sku Standard --allocation-method static --query publicIp.ipAddress -o tsv
 
