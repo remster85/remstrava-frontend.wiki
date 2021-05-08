@@ -1,5 +1,7 @@
 Map kubectl to aks :  ```az aks get-credentials --resource-group remstravaactivities --name remstrava```
 
+Access Kubernetes dashboard : https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/
+
 
 Create public IP address 
 ```
