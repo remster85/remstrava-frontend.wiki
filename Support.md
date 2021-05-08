@@ -1,0 +1,1 @@
+Map kubectl to aks :  ```az aks get-credentials --resource-group remstravaactivities --name remstrava```
