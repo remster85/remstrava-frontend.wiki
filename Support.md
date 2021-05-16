@@ -1,4 +1,6 @@
-Map kubectl to aks :  ```az aks get-credentials --resource-group remstravaactivities --name remstrava```
+Map kubectl to aks :  
+```az aks get-credentials --resource-group remstravaactivities --name remstrava```  
+```az aks get-credentials --resource-group stravaactivities --name aksremstrava```
 
 Access Kubernetes dashboard : https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/
 
