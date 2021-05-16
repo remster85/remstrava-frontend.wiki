@@ -5,6 +5,7 @@ Map kubectl to aks :
 Access Kubernetes dashboard : https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/  
 
 - az aks get-credentials --resource-group stravaactivities --name aksremstrava--admin
+- az aks install-cli
 - kubectl proxy
 - http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/workloads?namespace=default
 
