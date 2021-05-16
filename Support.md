@@ -2,7 +2,11 @@ Map kubectl to aks :
 ```az aks get-credentials --resource-group remstravaactivities --name remstrava```  
 ```az aks get-credentials --resource-group stravaactivities --name aksremstrava```
 
-Access Kubernetes dashboard : https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/
+Access Kubernetes dashboard : https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/  
+
+- az aks get-credentials --resource-group stravaactivities --name aksremstrava--admin
+- kubectl proxy
+- http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/workloads?namespace=default
 
 
 Create public IP address 
