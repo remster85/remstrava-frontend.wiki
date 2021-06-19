@@ -28,3 +28,8 @@ helm install nginx-ingress ingress-nginx/ingress-nginx --namespace ingress-basic
 
 Get all namespaces: 
 `--all-namespaces`
+
+See logs of a container that does not start properly
+```
+kubectl --v=8 logs  remstravafrontend-b99c95767-m5lx6 -n remstrava
+```
